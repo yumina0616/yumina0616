@@ -59,7 +59,7 @@ graduate school in that direction.
 | Simulation / Digital Twin | [cubesat-mini-digital-twin](https://github.com/yumina0616/cubesat-mini-digital-twin) | CubeSat digital-twin simulation |
 | LLM Agent | [llm-digital-twin-mini](https://github.com/yumina0616/llm-digital-twin-mini) | Digital-twin experiments combined with an LLM |
 | LLM Agent | [code-review-agent](https://github.com/yumina0616/code-review-agent) | LLM agent for automated code review |
-| LLM Agent | [edge-ai-safety-supervisor](https://github.com/yumina0616/edge-ai-safety-supervisor) | Supervisor that monitors and verdicts AI outputs for safety on edge devices |
+| LLM Agent | [rta-edge-inference](https://github.com/yumina0616/rta-edge-inference) | Supervisor that monitors and verdicts AI outputs for safety on edge devices |
 
 ---
 
